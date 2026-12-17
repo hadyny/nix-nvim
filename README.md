@@ -42,7 +42,7 @@ The dev shell installs these git hooks through devenv:
 
 | Category | Plugins |
 | ----------- | ------------------------------------------------------ |
-| Colorscheme | modus-themes.nvim |
+| Colorscheme | kanagawa.nvim |
 | UI | which-key.nvim, bufferline.nvim, fidget.nvim |
 | Search | telescope.nvim (+ fzf-native, frecency, ui-select) |
 | Files | yazi.nvim |

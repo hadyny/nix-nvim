@@ -115,15 +115,16 @@ vim.diagnostic.config {
   },
 }
 
-require('catppuccin').setup {
-  flavour = 'auto',
+-- Kanagawa picks its variant from 'background' when the colorscheme loads,
+-- and Neovim reloads the colorscheme whenever 'background' changes.
+require('kanagawa').setup {
   background = {
-    light = 'latte',
-    dark = 'mocha',
+    light = 'lotus',
+    dark = 'wave',
   },
 }
 
-vim.cmd.colorscheme('catppuccin')
+vim.cmd.colorscheme('kanagawa')
 
 -- Native plugins
 cmd.filetype('plugin', 'indent', 'on')

@@ -63,7 +63,7 @@ let
   # }
   all-plugins = with nvimPkgs.vimPlugins; [
     # themes
-    catppuccin-nvim
+    kanagawa-nvim
     # nix
     # typescript
     # csharp
